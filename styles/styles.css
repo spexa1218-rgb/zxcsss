@@ -1,0 +1,22 @@
+.explosion-heart {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    font-size: 26px;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: explode 1.8s ease-out forwards;
+    will-change: transform, opacity;
+}
+
+@keyframes explode {
+    to {
+        opacity: 0;
+        transform:
+            translate(
+                calc(-50% + var(--x)),
+                calc(-50% + var(--y))
+            )
+            scale(1.6);
+    }
+}
